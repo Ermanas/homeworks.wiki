@@ -1,7 +1,7 @@
 ```
 Author: Ermanas
 Branch: homework_2
-Commit: c922558959fbedb74b130acce81e3dcd83c22eff
+Commit: 03a21cdc5f2b0aefbe8e9b22f4e4ede4a6a8ec54
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -31,27 +31,35 @@ echo You spring fearless clever | ./fortune_teller
 
 +++ Expected output
 
-@@ -1,3 +1,9 @@
+@@ -1,9 +1,9 @@
 
  Welcome to the fortune teller program!
--Please enter your name: Please enter the time of year when you were born: 
--(pick from 'spring', 'summer', 'autumn', 'winter')Please enter an adjective: Please enter another adjective: You, the clever STL guru that eats UB for breakfast
+-Please enter your name: 
+-Please enter the time of year when you were born: 
 +Please enter your name:
 +Please enter the time of year when you were born:
-+(pick from 'spring', 'summer', 'autumn', 'winter')
+ (pick from 'spring', 'summer', 'autumn', 'winter')
+-Please enter an adjective: 
+-Please enter another adjective: 
 +Please enter an adjective:
 +Please enter another adjective:
-+
-+Here is your description:
-+You, the clever STL guru that eats UB for breakfast
+ 
+ Here is your description:
+ You, the clever STL guru that eats UB for breakfast
 
 ```
 
 **`stdout`**
 ```
 Welcome to the fortune teller program!
-Please enter your name: Please enter the time of year when you were born: 
-(pick from 'spring', 'summer', 'autumn', 'winter')Please enter an adjective: Please enter another adjective: You, the clever STL guru that eats UB for breakfast
+Please enter your name: 
+Please enter the time of year when you were born: 
+(pick from 'spring', 'summer', 'autumn', 'winter')
+Please enter an adjective: 
+Please enter another adjective: 
+
+Here is your description:
+You, the clever STL guru that eats UB for breakfast
 
 ```
 
