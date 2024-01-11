@@ -1,7 +1,7 @@
 ```
 Author: Ermanas
-Branch: homework_3
-Commit: e63a3a22ea9f6db0417a1a220016cab926fc69aa
+Branch: homework_4
+Commit: aaf73aacf7a9a12ec98190b3798998fde04443c5
 ```
 # Test results
 | Homework Name | Task Name | Test Name | Result |
@@ -16,5 +16,14 @@ Commit: e63a3a22ea9f6db0417a1a220016cab926fc69aa
 | Homework 3 | Guessing game | Build binary | ✅ |
 |  |  | Guess 1 out of 1 numbers | ✅ |
 |  |  | Guess after some searching | ✅ |
+| Homework 4 | Strings processing library | Configure CMake | ✅ |
+|  |  | Build code | ✅ |
+|  |  | Run your tests | ✅ |
+|  |  | Inject and build validation tests | ✅ |
+|  |  | Run your and validation tests | ✅ |
+|  | Strings processing binaries | Configure CMake | ✅ |
+|  |  | Build code | ✅ |
+|  |  | Split string | ✅ |
+|  |  | Trim string | ✅ |
 --------
 With ❤️ from Homework Bot 🤖
